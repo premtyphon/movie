@@ -1,0 +1,1189 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/89l06e",
+    "id": "89l06e",
+    "slide": 4,
+    "layoutId": "228c5697-e5a1-4521-923b-32066d6f983a",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display",
+      "Aptos Mono"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "228c5697-e5a1-4521-923b-32066d6f983a",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/gfmlkjm1",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#0B0D14",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rytsvu9k",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        64
+      ],
+      "geometry": "rect",
+      "fillColor": "#0F1420",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/yd0z6103",
+      "id": "3",
+      "bbox": [
+        0,
+        655,
+        1280,
+        65
+      ],
+      "geometry": "rect",
+      "fillColor": "#080A10",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/9s36hcrm",
+      "id": "4",
+      "bbox": [
+        64,
+        654,
+        1040,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#384052",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g7adsji5",
+      "id": "5",
+      "bbox": [
+        64,
+        674,
+        520,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Sources: local project files and dataset",
+      "textPreview": "Sources: local project files and dataset",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: local project files and dataset"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: local project files and dataset",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: local project files and dataset",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/rmhk3q5o",
+      "id": "6",
+      "bbox": [
+        1176,
+        670,
+        40,
+        24
+      ],
+      "geometry": "rect",
+      "text": "04",
+      "textPreview": "04",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Aptos Mono",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "04"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "04",
+          "runs": [
+            {
+              "index": 1,
+              "text": "04",
+              "fontSize": 14,
+              "typeface": "Aptos Mono",
+              "color": "#D4A853"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/y1kre1w7",
+      "id": "7",
+      "name": "kicker-ml architecture-marker",
+      "bbox": [
+        64,
+        37,
+        8,
+        8
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#38BDF8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/5o7qpg3e",
+      "id": "8",
+      "name": "kicker-ml architecture-label",
+      "bbox": [
+        82,
+        30,
+        320,
+        24
+      ],
+      "geometry": "rect",
+      "text": "ML ARCHITECTURE",
+      "textPreview": "ML ARCHITECTURE",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "ML ARCHITECTURE"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "ML ARCHITECTURE",
+          "runs": [
+            {
+              "index": 1,
+              "text": "ML ARCHITECTURE",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#38BDF8",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/g3ex0nux",
+      "id": "9",
+      "bbox": [
+        64,
+        88,
+        790,
+        92
+      ],
+      "geometry": "rect",
+      "text": "The recommender blends semantic content, neighbor lookup, behavior, and trend signals.",
+      "textPreview": "The recommender blends semantic content, neighbor lookup, behavior, and trend signals.",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The recommender blends semantic content,"
+          },
+          {
+            "index": 2,
+            "text": "neighbor lookup, behavior, and trend signals."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The recommender blends semantic content, neighbor lookup, behavior, and trend signals.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The recommender blends semantic content, neighbor lookup, behavior, and trend signals.",
+              "fontSize": 36,
+              "typeface": "Aptos Display",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/m94fu18j",
+      "id": "10",
+      "bbox": [
+        66,
+        178,
+        720,
+        50
+      ],
+      "geometry": "rect",
+      "text": "Cached vector artifacts keep the app responsive while preserving retraining controls.",
+      "textPreview": "Cached vector artifacts keep the app responsive while preserving retraining controls.",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Cached vector artifacts keep the app responsive while preserving retraining controls."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Cached vector artifacts keep the app responsive while preserving retraining controls.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Cached vector artifacts keep the app responsive while preserving retraining controls.",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fu18jqh0",
+      "id": "11",
+      "bbox": [
+        76,
+        280,
+        225,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/4fu18jqh",
+      "id": "12",
+      "bbox": [
+        76,
+        280,
+        5,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#D4A853",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/x0nuxc3y",
+      "id": "13",
+      "bbox": [
+        94,
+        294,
+        191,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Movies CSV",
+      "textPreview": "Movies CSV",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Movies CSV"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Movies CSV",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Movies CSV",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/qxs72x4n",
+      "id": "14",
+      "bbox": [
+        94,
+        323,
+        191,
+        72
+      ],
+      "geometry": "rect",
+      "text": "title, category, creator, cast, description, year, rating, popularity",
+      "textPreview": "title, category, creator, cast, description, year, rating, popularity",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "title, category, creator, cast, description,"
+          },
+          {
+            "index": 2,
+            "text": "year, rating, popularity"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "title, category, creator, cast, description, year, rating, popularity",
+          "runs": [
+            {
+              "index": 1,
+              "text": "title, category, creator, cast, description, year, rating, popularity",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fil0rqd4",
+      "id": "15",
+      "bbox": [
+        340,
+        280,
+        225,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/83itgfml",
+      "id": "16",
+      "bbox": [
+        340,
+        280,
+        5,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#6366F1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/xobm58z2",
+      "id": "17",
+      "bbox": [
+        358,
+        294,
+        191,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Feature text",
+      "textPreview": "Feature text",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Feature text"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Feature text",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Feature text",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/mtwra5gb",
+      "id": "18",
+      "bbox": [
+        358,
+        323,
+        191,
+        72
+      ],
+      "geometry": "rect",
+      "text": "cleaned tags combine metadata fields; rating and popularity normalized with MinMaxScaler",
+      "textPreview": "cleaned tags combine metadata fields; rating and popularity normalized with MinMaxScaler",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "cleaned tags combine metadata fields;"
+          },
+          {
+            "index": 2,
+            "text": "rating and popularity normalized with"
+          },
+          {
+            "index": 3,
+            "text": "MinMaxScaler"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "cleaned tags combine metadata fields; rating and popularity normalized with MinMaxScaler",
+          "runs": [
+            {
+              "index": 1,
+              "text": "cleaned tags combine metadata fields; rating and popularity normalized with MinMaxScaler",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/fepkzupw",
+      "id": "19",
+      "bbox": [
+        604,
+        280,
+        225,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/72x4nap4",
+      "id": "20",
+      "bbox": [
+        604,
+        280,
+        5,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#38BDF8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ih4byhgn",
+      "id": "21",
+      "bbox": [
+        622,
+        294,
+        191,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Vector models",
+      "textPreview": "Vector models",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Vector models"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Vector models",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Vector models",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/p8nqxs72",
+      "id": "22",
+      "bbox": [
+        622,
+        323,
+        191,
+        72
+      ],
+      "geometry": "rect",
+      "text": "TF-IDF, CountVectorizer, cosine similarity matrices, and NearestNeighbors",
+      "textPreview": "TF-IDF, CountVectorizer, cosine similarity matrices, and NearestNeighbors",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "TF-IDF, CountVectorizer, cosine similarity"
+          },
+          {
+            "index": 2,
+            "text": "matrices, and NearestNeighbors"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "TF-IDF, CountVectorizer, cosine similarity matrices, and NearestNeighbors",
+          "runs": [
+            {
+              "index": 1,
+              "text": "TF-IDF, CountVectorizer, cosine similarity matrices, and NearestNeighbors",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0nuxc3yl",
+      "id": "23",
+      "bbox": [
+        868,
+        280,
+        225,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7ed8bat4",
+      "id": "24",
+      "bbox": [
+        868,
+        280,
+        5,
+        126
+      ],
+      "geometry": "rect",
+      "fillColor": "#34D399",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 25,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/itgfmlkj",
+      "id": "25",
+      "bbox": [
+        886,
+        294,
+        191,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Rankers",
+      "textPreview": "Rankers",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Rankers"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Rankers",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Rankers",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 26,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/pkzupwb2",
+      "id": "26",
+      "bbox": [
+        886,
+        323,
+        191,
+        72
+      ],
+      "geometry": "rect",
+      "text": "search, similar items, personalized, collaborative, trending, category, and hybrid",
+      "textPreview": "search, similar items, personalized, collaborative, trending, category, and hybrid",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "search, similar items, personalized,"
+          },
+          {
+            "index": 2,
+            "text": "collaborative, trending, category, and"
+          },
+          {
+            "index": 3,
+            "text": "hybrid"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "search, similar items, personalized, collaborative, trending, category, and hybrid",
+          "runs": [
+            {
+              "index": 1,
+              "text": "search, similar items, personalized, collaborative, trending, category, and hybrid",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 27,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/0z61032l",
+      "id": "27",
+      "bbox": [
+        302,
+        341,
+        28,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#384052",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 28,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/7qpg3ex0",
+      "id": "28",
+      "bbox": [
+        325,
+        336,
+        10,
+        10
+      ],
+      "geometry": "rect",
+      "fillColor": "#6366F1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 29,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/i5sneloj",
+      "id": "29",
+      "bbox": [
+        566,
+        341,
+        28,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#384052",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 30,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/obm58z25",
+      "id": "30",
+      "bbox": [
+        589,
+        336,
+        10,
+        10
+      ],
+      "geometry": "rect",
+      "fillColor": "#38BDF8",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 31,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hwfyxobm",
+      "id": "31",
+      "bbox": [
+        830,
+        341,
+        28,
+        2
+      ],
+      "geometry": "rect",
+      "fillColor": "#384052",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 32,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/65wjudg7",
+      "id": "32",
+      "bbox": [
+        853,
+        336,
+        10,
+        10
+      ],
+      "geometry": "rect",
+      "fillColor": "#34D399",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 33,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zqtcj6to",
+      "id": "33",
+      "bbox": [
+        340,
+        454,
+        488,
+        44
+      ],
+      "geometry": "rect",
+      "fillColor": "#101520",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 34,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/oza1gvy9",
+      "id": "34",
+      "bbox": [
+        362,
+        466,
+        445,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Model cache: models/recommendation_cache.pkl refreshes automatically when dataset signature changes or manually from Admin.",
+      "textPreview": "Model cache: models/recommendation_cache.pkl refreshes automatically when dataset signature changes or manually from Admin.",
+      "resolvedFontSize": 13,
+      "resolvedTextStyle": {
+        "fontSize": 13,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Model cache: models/recommendation_cache.pkl refreshes automatically when"
+          },
+          {
+            "index": 2,
+            "text": "dataset signature changes or manually from Admin."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Model cache: models/recommendation_cache.pkl refreshes automatically when dataset signature changes or manually from Admin.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Model cache: models/recommendation_cache.pkl refreshes automatically when dataset signature changes or manually from Admin.",
+              "fontSize": 13,
+              "typeface": "Aptos",
+              "color": "#E9EDF5"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 35,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hk3q5o7q",
+      "id": "35",
+      "bbox": [
+        78,
+        545,
+        880,
+        30
+      ],
+      "geometry": "rect",
+      "text": "Why it matters: reviewers can see both ML technique depth and product-level ranking behavior in one running app.",
+      "textPreview": "Why it matters: reviewers can see both ML technique depth and product-level ranking behavior in one running app.",
+      "resolvedFontSize": 18,
+      "resolvedTextStyle": {
+        "fontSize": 18,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Why it matters: reviewers can see both ML technique depth and product-level ranking behavior in one running app."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Why it matters: reviewers can see both ML technique depth and product-level ranking behavior in one running app.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Why it matters: reviewers can see both ML technique depth and product-level ranking behavior in one running app.",
+              "fontSize": 18,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

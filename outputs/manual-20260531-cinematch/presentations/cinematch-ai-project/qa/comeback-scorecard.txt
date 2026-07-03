@@ -1,0 +1,13 @@
+Rubric draft before render:
+story 4.5
+specificity 4.5
+rhythm 4.0
+whitespace 4.0
+chart clarity 4.0
+typography 4.0
+restraint 4.5
+precision 4.5
+coherence 4.0
+reference delta n/a
+Profile gate: product-platform pass pending render QA.
+Known caveat: no app screenshots embedded because none were provided; diagrams are editable and source-backed.

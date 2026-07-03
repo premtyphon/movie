@@ -1,0 +1,8 @@
+1. Cover with project thesis and metric rail.
+2. Horizontal workflow loop showing discovery, signal capture, ranking, save/export.
+3. Role-aware product map with user pages and admin pages.
+4. Layered ML architecture diagram from data to model cache to recommendation modes.
+5. Hybrid score bridge with weighted bars and fallback logic.
+6. Database entity model plus live count strip.
+7. Analytics/export matrix tying charts to reviewer outputs.
+8. Demo script and roadmap timeline.

@@ -1,0 +1,13 @@
+Thesis: Cinematch AI is more than a movie browser; it is a full local recommendation platform with secure users, persistent behavior signals, hybrid ML ranking, analytics, and exports.
+Audience: project reviewer, recruiter, faculty evaluator, or demo panel.
+One-line arc: start with the user promise, prove the product surface, explain the recommender and data architecture, then close with demo flow and next-step roadmap.
+
+Slides:
+1. Claim: Cinematch AI turns a local movie catalog into a personalized recommendation product. Proof: launch metrics and capability rail.
+2. Claim: The app covers the full recommendation loop from discovery to saved intent. Proof: workflow loop.
+3. Claim: The Streamlit surface is organized around real user and admin jobs. Proof: page map and role split.
+4. Claim: The recommendation engine blends semantic, behavioral, and popularity signals. Proof: pipeline architecture.
+5. Claim: The hybrid score makes ranking explainable instead of opaque. Proof: weighted score bridge.
+6. Claim: SQLite turns interactions into reusable personalization signals. Proof: data model and current DB counts.
+7. Claim: Analytics and exports make recommendations reviewable outside the app. Proof: dashboard/export matrix.
+8. Claim: The demo can show the whole platform in minutes, with clear extensions. Proof: demo runbook and roadmap.

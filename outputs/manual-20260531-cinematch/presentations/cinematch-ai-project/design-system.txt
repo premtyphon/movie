@@ -1,0 +1,10 @@
+Slide size: 1280x720.
+Background: deep ink #0b0d14 with subtle full-slide bands; avoid gradients as primary structure.
+Typography: Aptos Display for titles, Aptos for body, Aptos Mono for small technical labels.
+Palette: ink #0b0d14, panel #141824, paper #f4f0e7, muted #8d96aa, gold #d4a853, indigo #6366f1, emerald #34d399, rose #f472b6, sky #38bdf8.
+Chart grammar: direct labels, no legends when labels suffice, bars in one accent color with muted baselines.
+Diagram grammar: large labeled lanes, thin hairline connectors, simple dot markers, no pseudo-logo marks.
+Footer: source note at lower left, page marker at lower right.
+Kicker: small dot marker plus uppercase label, vertically centered.
+Layout families: cover with metric rail, workflow loop, page map, architecture lanes, score bridge, entity model, capability matrix, runbook/roadmap.
+Banned motifs: decorative logo approximations, generic SaaS card wall, repeated title-subtitle-box grid, unsupported screenshots.

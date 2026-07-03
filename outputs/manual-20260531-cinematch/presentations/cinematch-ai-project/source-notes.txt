@@ -1,0 +1,13 @@
+Sources used:
+- README.md: product scope, features, setup, ML design, database notes, dataset schema
+- app.py: Streamlit pages, sidebar controls, recommendation modes, dashboard, admin, profile/export flows
+- recommendation/engine.py: TF-IDF, CountVectorizer, cosine similarity, NearestNeighbors, collaborative filtering weights, hybrid score formula
+- database/db_manager.py and database/schema.sql: users, interactions, favorites, search_history tables and indexed persistence layer
+- authentication/auth_service.py: signup validation, PBKDF2-HMAC-SHA256 password hashing, constant-time comparison, admin role rule
+- visualizations/charts.py: Plotly dashboard charts for categories, activity, top recommendations, confidence, trending
+- utils/exporter.py: CSV and PDF report export capability
+- requirements.txt: Python-only stack
+- data/movies.csv: 170 catalog items, average rating 8.127, max 9.3, min 5.3, top popularity examples
+- database/recommendation_platform.db: users 1, interactions 6, favorites 0, searches 2 at time of deck creation
+Identity assets:
+- No logos, app icons, mascots, product UI screenshots, partner marks, or customer marks embedded.

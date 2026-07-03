@@ -1,0 +1,892 @@
+{
+  "schema": "openai.presentation.layout/v4",
+  "unit": "px",
+  "slide": {
+    "aid": "sl/5j4ib6",
+    "id": "5j4ib6",
+    "slide": 7,
+    "layoutId": "228c5697-e5a1-4521-923b-32066d6f983a",
+    "layoutName": "Title Slide",
+    "layoutType": "title",
+    "masterLayoutId": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+    "masterLayoutName": "Master",
+    "frame": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "theme": {
+    "colorSchemeName": "ChatGPT",
+    "colors": {
+      "accent1": "#156082",
+      "accent2": "#E97132",
+      "accent3": "#196B24",
+      "accent4": "#0F9ED5",
+      "accent5": "#A02B93",
+      "accent6": "#4EA72E",
+      "bg1": "#FFFFFF",
+      "bg2": "#000000",
+      "tx1": "#1F1F1F",
+      "tx2": "#FFFFFF",
+      "dk1": "#000000",
+      "lt1": "#FFFFFF",
+      "dk2": "#0E2841",
+      "lt2": "#E8E8E8",
+      "hlink": "#467886",
+      "folHlink": "#96607D"
+    },
+    "typefaces": [
+      "Aptos",
+      "Aptos Display",
+      "Aptos Mono"
+    ]
+  },
+  "inheritedLayers": [
+    {
+      "scope": "layout",
+      "id": "228c5697-e5a1-4521-923b-32066d6f983a",
+      "name": "Title Slide",
+      "type": "title",
+      "parentLayoutId": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+      "elements": []
+    },
+    {
+      "scope": "master",
+      "id": "f01d4c67-f1c5-4757-bb47-937fbfb1a1b8",
+      "name": "Master",
+      "type": "master",
+      "elements": []
+    }
+  ],
+  "elements": [
+    {
+      "order": 1,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/ap4r65wj",
+      "id": "1",
+      "bbox": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "geometry": "rect",
+      "fillColor": "#0B0D14",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 2,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hgn29gr2",
+      "id": "2",
+      "bbox": [
+        0,
+        0,
+        1280,
+        64
+      ],
+      "geometry": "rect",
+      "fillColor": "#0F1420",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 3,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/svu9knih",
+      "id": "3",
+      "bbox": [
+        0,
+        655,
+        1280,
+        65
+      ],
+      "geometry": "rect",
+      "fillColor": "#080A10",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 4,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zidonyd0",
+      "id": "4",
+      "bbox": [
+        64,
+        654,
+        1040,
+        1
+      ],
+      "geometry": "rect",
+      "fillColor": "#384052",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 5,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a1gvy90j",
+      "id": "5",
+      "bbox": [
+        64,
+        674,
+        520,
+        20
+      ],
+      "geometry": "rect",
+      "text": "Sources: local project files and dataset",
+      "textPreview": "Sources: local project files and dataset",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Sources: local project files and dataset"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Sources: local project files and dataset",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Sources: local project files and dataset",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 6,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hoza1gvy",
+      "id": "6",
+      "bbox": [
+        1176,
+        670,
+        40,
+        24
+      ],
+      "geometry": "rect",
+      "text": "07",
+      "textPreview": "07",
+      "resolvedFontSize": 14,
+      "resolvedTextStyle": {
+        "fontSize": 14,
+        "typeface": "Aptos Mono",
+        "alignment": "right"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "07"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "07",
+          "runs": [
+            {
+              "index": 1,
+              "text": "07",
+              "fontSize": 14,
+              "typeface": "Aptos Mono",
+              "color": "#D4A853"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 7,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/s36hcrmh",
+      "id": "7",
+      "name": "kicker-review outputs-marker",
+      "bbox": [
+        64,
+        37,
+        8,
+        8
+      ],
+      "geometry": "ellipse",
+      "fillColor": "#F472B6",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 8,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/3m94fu18",
+      "id": "8",
+      "name": "kicker-review outputs-label",
+      "bbox": [
+        82,
+        30,
+        320,
+        24
+      ],
+      "geometry": "rect",
+      "text": "REVIEW OUTPUTS",
+      "textPreview": "REVIEW OUTPUTS",
+      "resolvedFontSize": 11,
+      "resolvedTextStyle": {
+        "fontSize": 11,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "REVIEW OUTPUTS"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "REVIEW OUTPUTS",
+          "runs": [
+            {
+              "index": 1,
+              "text": "REVIEW OUTPUTS",
+              "fontSize": 11,
+              "typeface": "Aptos",
+              "color": "#F472B6",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 9,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a5gbq1or",
+      "id": "9",
+      "bbox": [
+        64,
+        88,
+        790,
+        92
+      ],
+      "geometry": "rect",
+      "text": "Analytics and exports make recommendation quality visible.",
+      "textPreview": "Analytics and exports make recommendation quality visible.",
+      "resolvedFontSize": 36,
+      "resolvedTextStyle": {
+        "fontSize": 36,
+        "typeface": "Aptos Display",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Analytics and exports make recommendation quality"
+          },
+          {
+            "index": 2,
+            "text": "visible."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Analytics and exports make recommendation quality visible.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Analytics and exports make recommendation quality visible.",
+              "fontSize": 36,
+              "typeface": "Aptos Display",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 10,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kf6dcbul",
+      "id": "10",
+      "bbox": [
+        66,
+        178,
+        720,
+        50
+      ],
+      "geometry": "rect",
+      "text": "The project includes the artifacts a reviewer expects from a productized ML demo.",
+      "textPreview": "The project includes the artifacts a reviewer expects from a productized ML demo.",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "The project includes the artifacts a reviewer expects from a productized ML demo."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "The project includes the artifacts a reviewer expects from a productized ML demo.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "The project includes the artifacts a reviewer expects from a productized ML demo.",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 11,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d0z61032",
+      "id": "11",
+      "bbox": [
+        88,
+        282,
+        320,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 12,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/29gr2p8n",
+      "id": "12",
+      "bbox": [
+        88,
+        282,
+        5,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#D4A853",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 13,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/vu9knih4",
+      "id": "13",
+      "bbox": [
+        106,
+        296,
+        286,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Dashboard charts",
+      "textPreview": "Dashboard charts",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Dashboard charts"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Dashboard charts",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Dashboard charts",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 14,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/knih4byh",
+      "id": "14",
+      "bbox": [
+        106,
+        325,
+        286,
+        110
+      ],
+      "geometry": "rect",
+      "text": "Popular categories, user activity over time, top recommended/interacted items, confidence bars, and trending scatter.",
+      "textPreview": "Popular categories, user activity over time, top recommended/interacted items, confidence bars, and trending scatter.",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 3,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Popular categories, user activity over time, top"
+          },
+          {
+            "index": 2,
+            "text": "recommended/interacted items, confidence bars, and"
+          },
+          {
+            "index": 3,
+            "text": "trending scatter."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Popular categories, user activity over time, top recommended/interacted items, confidence bars, and trending scatter.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Popular categories, user activity over time, top recommended/interacted items, confidence bars, and trending scatter.",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 15,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/d8bat47y",
+      "id": "15",
+      "bbox": [
+        480,
+        282,
+        320,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 16,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/2lszqtcj",
+      "id": "16",
+      "bbox": [
+        480,
+        282,
+        5,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#6366F1",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 17,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/v6psfil0",
+      "id": "17",
+      "bbox": [
+        498,
+        296,
+        286,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Profile exports",
+      "textPreview": "Profile exports",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Profile exports"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Profile exports",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Profile exports",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 18,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/kre1w7mp",
+      "id": "18",
+      "bbox": [
+        498,
+        325,
+        286,
+        110
+      ],
+      "geometry": "rect",
+      "text": "Current recommendation lists can be exported to CSV or a Matplotlib-built PDF report.",
+      "textPreview": "Current recommendation lists can be exported to CSV or a Matplotlib-built PDF report.",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Current recommendation lists can be exported to CSV or a"
+          },
+          {
+            "index": 2,
+            "text": "Matplotlib-built PDF report."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Current recommendation lists can be exported to CSV or a Matplotlib-built PDF report.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Current recommendation lists can be exported to CSV or a Matplotlib-built PDF report.",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 19,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/dcbulwva",
+      "id": "19",
+      "bbox": [
+        872,
+        282,
+        320,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#171C29",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 20,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/h0fepkzu",
+      "id": "20",
+      "bbox": [
+        872,
+        282,
+        5,
+        164
+      ],
+      "geometry": "rect",
+      "fillColor": "#34D399",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 21,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/sfil0rqd",
+      "id": "21",
+      "bbox": [
+        890,
+        296,
+        286,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Admin review",
+      "textPreview": "Admin review",
+      "resolvedFontSize": 15,
+      "resolvedTextStyle": {
+        "fontSize": 15,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Admin review"
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Admin review",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Admin review",
+              "fontSize": 15,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 22,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/zupwb2hw",
+      "id": "22",
+      "bbox": [
+        890,
+        325,
+        286,
+        110
+      ],
+      "geometry": "rect",
+      "text": "Admin users see platform counts, the catalog table, all interactions, and cache retraining controls.",
+      "textPreview": "Admin users see platform counts, the catalog table, all interactions, and cache retraining controls.",
+      "resolvedFontSize": 11.51,
+      "resolvedTextStyle": {
+        "fontSize": 11.51,
+        "typeface": "Aptos",
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 2,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Admin users see platform counts, the catalog table, all"
+          },
+          {
+            "index": 2,
+            "text": "interactions, and cache retraining controls."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Admin users see platform counts, the catalog table, all interactions, and cache retraining controls.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Admin users see platform counts, the catalog table, all interactions, and cache retraining controls.",
+              "fontSize": 11.51,
+              "typeface": "Aptos",
+              "color": "#8D96AA"
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    },
+    {
+      "order": 23,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/a9w3m94f",
+      "id": "23",
+      "bbox": [
+        130,
+        500,
+        1010,
+        54
+      ],
+      "geometry": "rect",
+      "fillColor": "#101520",
+      "lineColor": "#384052",
+      "lineWidth": 1
+    },
+    {
+      "order": 24,
+      "kind": "shape",
+      "scope": "slide",
+      "aid": "sh/hcrmhk3q",
+      "id": "24",
+      "bbox": [
+        160,
+        516,
+        950,
+        22
+      ],
+      "geometry": "rect",
+      "text": "Reviewer takeaway: the app can demonstrate model behavior, user behavior, and exportable output without leaving the Python stack.",
+      "textPreview": "Reviewer takeaway: the app can demonstrate model behavior, user behavior, and exportable output without leaving the Python stack.",
+      "resolvedFontSize": 17,
+      "resolvedTextStyle": {
+        "fontSize": 17,
+        "typeface": "Aptos",
+        "bold": true,
+        "alignment": "left"
+      },
+      "textLayout": {
+        "lineCount": 1,
+        "lines": [
+          {
+            "index": 1,
+            "text": "Reviewer takeaway: the app can demonstrate model behavior, user behavior, and exportable output without leaving the Python stack."
+          }
+        ]
+      },
+      "paragraphs": [
+        {
+          "index": 1,
+          "text": "Reviewer takeaway: the app can demonstrate model behavior, user behavior, and exportable output without leaving the Python stack.",
+          "runs": [
+            {
+              "index": 1,
+              "text": "Reviewer takeaway: the app can demonstrate model behavior, user behavior, and exportable output without leaving the Python stack.",
+              "fontSize": 17,
+              "typeface": "Aptos",
+              "color": "#E9EDF5",
+              "bold": true
+            }
+          ]
+        }
+      ],
+      "fillColor": "rgba(0, 0, 0, 0)",
+      "lineColor": "rgba(0, 0, 0, 0)",
+      "lineWidth": 0
+    }
+  ],
+  "composeRuns": []
+}

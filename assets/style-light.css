@@ -1,0 +1,511 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Inter:wght@300;400;500;700&display=swap');
+
+/* ═══════════════════════════════════════════════════════════════
+   CINEMATCH AI — CINEMATIC LIGHT THEME
+   Premium warm cinema aesthetic with gold accents
+   ═══════════════════════════════════════════════════════════════ */
+
+/* ── Keyframe Animations ──────────────────────────────────────── */
+
+@keyframes cinematicBg {
+    0%   { background-position: 0% 50%; }
+    50%  { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+@keyframes shimmer {
+    0%, 100% { background-position: 0% 50%; }
+    50%      { background-position: 100% 50%; }
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50%      { transform: translateY(-30px) scale(1.05); }
+}
+
+@keyframes floatReverse {
+    0%, 100% { transform: translateY(0) scale(1); }
+    50%      { transform: translateY(25px) scale(0.95); }
+}
+
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes barFill {
+    from { width: 0; }
+}
+
+/* ── Main App Background ─────────────────────────────────────── */
+
+.stApp {
+    background: linear-gradient(-45deg, #faf8f5, #f0ece4, #f5f0e8, #faf8f5);
+    background-size: 400% 400%;
+    animation: cinematicBg 20s ease infinite;
+    background-attachment: fixed;
+    color: #1e293b;
+    font-family: 'Inter', sans-serif;
+}
+
+/* ── Floating Bokeh Orbs ──────────────────────────────────────── */
+
+.stApp::before {
+    content: '';
+    position: fixed;
+    top: -10%;
+    left: -5%;
+    width: 500px;
+    height: 500px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(212, 168, 83, 0.06) 0%, transparent 70%);
+    animation: float 12s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+.stApp::after {
+    content: '';
+    position: fixed;
+    bottom: -10%;
+    right: -5%;
+    width: 600px;
+    height: 600px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(99, 102, 241, 0.04) 0%, transparent 70%);
+    animation: floatReverse 15s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+}
+
+/* ── Streamlit Header ─────────────────────────────────────────── */
+
+header[data-testid="stHeader"] {
+    background: transparent !important;
+}
+
+/* ── Sidebar ──────────────────────────────────────────────────── */
+
+[data-testid="stSidebar"] {
+    background: rgba(255, 252, 247, 0.8) !important;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-right: 3px solid rgba(212, 168, 83, 0.2);
+}
+
+[data-testid="stSidebar"] .stMarkdown {
+    color: #3d3d4f;
+}
+
+/* ── Sidebar User Card ────────────────────────────────────────── */
+
+.sidebar-user-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(212, 168, 83, 0.2);
+    border-left: 3px solid #d4a853;
+    border-radius: 12px;
+    padding: 1rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+/* ── Auth Container ───────────────────────────────────────────── */
+
+.auth-container {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(24px);
+    -webkit-backdrop-filter: blur(24px);
+    border: 1px solid rgba(212, 168, 83, 0.2);
+    border-radius: 20px;
+    padding: 2.5rem;
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.06),
+        0 0 40px rgba(212, 168, 83, 0.04);
+    animation: fadeInUp 0.6s ease-out;
+}
+
+/* ── Auth Hero ────────────────────────────────────────────────── */
+
+.auth-hero {
+    text-align: center;
+    margin-bottom: 1rem;
+}
+
+.auth-tagline {
+    font-family: 'Inter', sans-serif;
+    font-style: italic;
+    color: #64748b;
+    font-size: 1.05rem;
+    margin-top: 0.3rem;
+}
+
+/* ── Auth Feature Cards ───────────────────────────────────────── */
+
+.feature-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    border-radius: 14px;
+    padding: 1.2rem;
+    text-align: center;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.04);
+}
+
+.feature-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(212, 168, 83, 0.25);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+}
+
+/* ── Auth Footer ──────────────────────────────────────────────── */
+
+.auth-footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 0.8rem;
+    margin-top: 2rem;
+    letter-spacing: 0.03em;
+}
+
+/* ═══════════════════════════════════════════════════════════════
+   FORM INPUT VISIBILITY — Light Mode
+   ═══════════════════════════════════════════════════════════════ */
+
+.stTextInput > div > div > input {
+    background: rgba(255, 255, 255, 0.95) !important;
+    border: 1px solid rgba(212, 168, 83, 0.25) !important;
+    color: #1a1a2e !important;
+    border-radius: 10px !important;
+    padding: 0.75rem 1rem !important;
+    font-size: 1rem !important;
+    font-family: 'Inter', sans-serif !important;
+    caret-color: #b8860b !important;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.stTextInput > div > div > input:focus {
+    border-color: rgba(212, 168, 83, 0.6) !important;
+    box-shadow: 0 0 15px rgba(212, 168, 83, 0.1) !important;
+    outline: none !important;
+}
+
+.stTextInput > div > div > input::placeholder {
+    color: rgba(100, 100, 120, 0.45) !important;
+}
+
+.stTextInput > label,
+.stSelectbox > label,
+.stMultiSelect > label,
+.stSlider > label {
+    color: #2d2d3f !important;
+    font-weight: 500 !important;
+    font-size: 0.95rem !important;
+    letter-spacing: 0.02em !important;
+    font-family: 'Inter', sans-serif !important;
+}
+
+/* ── App Title ────────────────────────────────────────────────── */
+
+.app-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, #3730a3 0%, #6366f1 40%, #d4a853 100%);
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    margin-bottom: 0.2rem;
+    letter-spacing: -0.02em;
+    animation: shimmer 4s ease-in-out infinite;
+}
+
+/* ── Subtitle ─────────────────────────────────────────────────── */
+
+.subtitle {
+    font-family: 'Inter', sans-serif;
+    color: #64748b;
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* ── Item Cards ───────────────────────────────────────────────── */
+
+.card {
+    border: 1px solid rgba(0, 0, 0, 0.06);
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border-radius: 16px;
+    padding: 1.5rem;
+    min-height: 280px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    animation: fadeInUp 0.5s ease-out;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow:
+        0 20px 50px rgba(0, 0, 0, 0.08),
+        0 0 25px rgba(212, 168, 83, 0.06);
+    border-color: rgba(212, 168, 83, 0.3);
+}
+
+.card-title {
+    font-family: 'Outfit', sans-serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 0.3rem;
+    letter-spacing: 0.01em;
+}
+
+/* ── Muted Text ───────────────────────────────────────────────── */
+
+.muted {
+    color: #64748b;
+    font-size: 0.88rem;
+}
+
+/* ── Badges ───────────────────────────────────────────────────── */
+
+.badge {
+    display: inline-block;
+    border-radius: 999px;
+    padding: 0.2rem 0.65rem;
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.1) 0%, rgba(124, 58, 237, 0.1) 100%);
+    color: #4f46e5;
+    border: 1px solid rgba(79, 70, 229, 0.2);
+    font-size: 0.72rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-right: 0.3rem;
+    margin-bottom: 0.4rem;
+    transition: all 0.2s ease;
+}
+
+.badge:hover {
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.2) 0%, rgba(124, 58, 237, 0.2) 100%);
+    transform: scale(1.05);
+}
+
+/* ── Confidence ───────────────────────────────────────────────── */
+
+.confidence {
+    color: #b8860b;
+    font-weight: 700;
+    font-size: 0.95rem;
+    margin-top: 0.5rem;
+}
+
+/* ── Star Rating ──────────────────────────────────────────────── */
+
+.star-rating {
+    color: #d4a853;
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+    margin-bottom: 0.2rem;
+}
+
+/* ── Confidence Bar ───────────────────────────────────────────── */
+
+.confidence-bar {
+    height: 6px;
+    background: rgba(0, 0, 0, 0.06);
+    border-radius: 3px;
+    margin-top: 0.4rem;
+    overflow: hidden;
+}
+
+.confidence-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #d4a853, #6366f1);
+    border-radius: 3px;
+    transition: width 1s ease;
+    animation: barFill 1.2s ease-out;
+}
+
+/* ── Metric Cards ─────────────────────────────────────────────── */
+
+[data-testid="stMetricValue"] {
+    font-family: 'Outfit', sans-serif !important;
+    color: #b8860b !important;
+    font-weight: 700 !important;
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748b !important;
+    text-transform: uppercase !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.08em !important;
+}
+
+/* ── Section Divider ──────────────────────────────────────────── */
+
+.section-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, rgba(212, 168, 83, 0.3), transparent);
+    margin: 1.5rem 0;
+    border: none;
+}
+
+/* ── Page Icon ────────────────────────────────────────────────── */
+
+.page-icon {
+    font-size: 2rem;
+    margin-right: 0.5rem;
+    vertical-align: middle;
+}
+
+/* ── Buttons ──────────────────────────────────────────────────── */
+
+div.stButton > button {
+    border-radius: 10px;
+    border: 1px solid rgba(212, 168, 83, 0.2);
+    background: linear-gradient(135deg, rgba(212, 168, 83, 0.08) 0%, rgba(99, 102, 241, 0.08) 100%);
+    backdrop-filter: blur(8px);
+    color: #1e293b;
+    font-weight: 600;
+    letter-spacing: 0.02em;
+    font-family: 'Inter', sans-serif;
+    transition: all 0.3s ease;
+}
+
+div.stButton > button:hover {
+    border-color: #d4a853;
+    background: linear-gradient(135deg, rgba(212, 168, 83, 0.18) 0%, rgba(99, 102, 241, 0.12) 100%);
+    color: #0f172a;
+    box-shadow: 0 0 20px rgba(212, 168, 83, 0.12);
+    transform: translateY(-2px);
+}
+
+/* ── Form Submit Button ───────────────────────────────────────── */
+
+div.stFormSubmitButton > button {
+    background: linear-gradient(135deg, #d4a853 0%, #b8860b 50%, #6366f1 100%) !important;
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    font-size: 1.05rem !important;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.7rem 1.5rem !important;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    box-shadow: 0 4px 20px rgba(212, 168, 83, 0.2);
+    transition: all 0.3s ease !important;
+}
+
+div.stFormSubmitButton > button:hover {
+    box-shadow: 0 6px 30px rgba(212, 168, 83, 0.35) !important;
+    transform: translateY(-2px) !important;
+    filter: brightness(1.1);
+}
+
+/* ── Tabs ─────────────────────────────────────────────────────── */
+
+button[data-baseweb="tab"] {
+    color: #64748b !important;
+    font-family: 'Inter', sans-serif !important;
+    font-weight: 600 !important;
+    font-size: 1rem !important;
+    border-bottom: 2px solid transparent !important;
+    transition: all 0.3s ease !important;
+}
+
+button[data-baseweb="tab"]:hover {
+    color: #3d3d4f !important;
+}
+
+button[data-baseweb="tab"][aria-selected="true"] {
+    color: #b8860b !important;
+    border-bottom-color: #d4a853 !important;
+}
+
+/* ── Selectbox, Radio ─────────────────────────────────────────── */
+
+[data-testid="stSidebar"] .stRadio > label {
+    color: #3d3d4f !important;
+}
+
+div[data-baseweb="select"] > div {
+    background: rgba(255, 255, 255, 0.9) !important;
+    border-color: rgba(212, 168, 83, 0.2) !important;
+    color: #1e293b !important;
+}
+
+/* ── Custom Scrollbar ─────────────────────────────────────────── */
+
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(212, 168, 83, 0.25);
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(212, 168, 83, 0.4);
+}
+
+/* ── Toast Notifications ──────────────────────────────────────── */
+
+div[data-testid="stToast"] {
+    background: rgba(255, 255, 255, 0.95) !important;
+    backdrop-filter: blur(12px) !important;
+    border-left: 3px solid #d4a853 !important;
+    border-radius: 10px !important;
+}
+
+/* ── Dataframe ────────────────────────────────────────────────── */
+
+.stDataFrame {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* ── General Typography ───────────────────────────────────────── */
+
+p, div, span {
+    font-family: 'Inter', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    color: #0f172a;
+}
+
+/* ── Alerts ───────────────────────────────────────────────────── */
+
+div[data-testid="stAlert"] {
+    border-radius: 10px !important;
+    backdrop-filter: blur(8px) !important;
+}
+
+/* ── Expander ─────────────────────────────────────────────────── */
+
+details {
+    border: 1px solid rgba(212, 168, 83, 0.1) !important;
+    border-radius: 12px !important;
+    background: rgba(255, 255, 255, 0.6) !important;
+}
+
+/* ── Segmented Control ────────────────────────────────────────── */
+
+div[data-testid="stSegmentedControl"] button {
+    color: #64748b !important;
+    transition: all 0.3s ease !important;
+}
+
+div[data-testid="stSegmentedControl"] button[aria-checked="true"] {
+    color: #b8860b !important;
+    background: rgba(212, 168, 83, 0.1) !important;
+}

@@ -1,0 +1,8 @@
+task mode: create
+primary deck-profile: product-platform
+secondary profile gates: engineering-platform for ML/data architecture accuracy
+required proof objects: product workflow map, architecture diagram, hybrid ranking mix, data model, current dataset metrics, demo path
+source/asset requirements: local README, app.py, recommendation/engine.py, database/db_manager.py, authentication/auth_service.py, visualizations/charts.py, utils/exporter.py, requirements.txt, data/movies.csv, local SQLite counts
+brand authenticity constraints: no external logos or fabricated brand marks; use project name, colors, typography, and abstract editable diagrams only
+profile-specific QA gates: product-to-business linkage, accurate technical labels, no generic feature-card-only narrative
+known missing inputs: no screenshots were provided; deck uses editable diagrams and project metrics rather than UI screenshots
